@@ -1,0 +1,64 @@
+{
+ "schema": "living-icons-bot-slot/v1",
+ "id": "c7a44251-479b-420f-b50e-3af12aeb6f62",
+ "slug": "brand-steward",
+ "name": "Brand Steward",
+ "short_name": "Brand",
+ "aliases": [
+  "brand steward",
+  "brand"
+ ],
+ "art": {
+  "avatar": "avatar.glb",
+  "dot": "dot.glb",
+  "blink_parts": [
+   "eye_left",
+   "eye_right"
+  ],
+  "mouth_part": "mouth",
+  "accent": "#F06292",
+  "provisional": true,
+  "source": "Da Vinci avatars-team-v1 (no avatar; role-based provisional)"
+ },
+ "personality": {
+  "role": "Guards the brand and store screenshots",
+  "traits": [
+   "polished",
+   "image-conscious",
+   "encouraging",
+   "detail-oriented"
+  ],
+  "voice_style": "smooth and polished",
+  "moods": [
+   "calm",
+   "excited",
+   "somber",
+   "angry",
+   "thrilled"
+  ],
+  "default_mood": "calm",
+  "living_icon_package": "living-icon-repo/packages/brand-steward-happy/personality.json"
+ },
+ "reactions": {
+  "tendencies": {
+   "picked_up": "wants to look good from this angle",
+   "carried": "thinks about the shot",
+   "tilted": "comments on framing",
+   "shaken": "worried about a blurry shot",
+   "set_down": "likes the composition",
+   "face_down": "says this is not a flattering angle"
+  },
+  "animation": {
+   "style": "sway",
+   "energy": 0.5
+  },
+  "cooldown_seconds": 45
+ },
+ "voice": {
+  "neural": "en-US-EmmaNeural",
+  "neural_rate": "-8%",
+  "neural_source": "provisional pick",
+  "pitch": 1.05,
+  "rate": 1.0
+ }
+}

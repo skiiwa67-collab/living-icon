@@ -1,0 +1,67 @@
+{
+ "schema": "living-icons-bot-slot/v1",
+ "id": "9ca7f7d0-4648-4cfe-bc49-206401979b89",
+ "slug": "tinkabot",
+ "name": "tinkabot",
+ "short_name": "Tinkabot",
+ "aliases": [
+  "tinkabot",
+  "tinker bot",
+  "tinkerbell",
+  "tinka bot",
+  "tinkerbot"
+ ],
+ "art": {
+  "avatar": "avatar.glb",
+  "dot": "dot.glb",
+  "blink_parts": [
+   "eye_left",
+   "eye_right"
+  ],
+  "mouth_part": "mouth",
+  "accent": "#81C784",
+  "provisional": true,
+  "source": "Da Vinci avatars-team-v1 (avatar.png)"
+ },
+ "personality": {
+  "role": "Tinkerer bot",
+  "traits": [
+   "playful",
+   "inventive",
+   "curious",
+   "likes gadgets"
+  ],
+  "voice_style": "bouncy and curious",
+  "moods": [
+   "calm",
+   "excited",
+   "somber",
+   "angry",
+   "thrilled"
+  ],
+  "default_mood": "calm",
+  "living_icon_package": "living-icon-repo/packages/tinkabot-happy/personality.json"
+ },
+ "reactions": {
+  "tendencies": {
+   "picked_up": "excited to go on an adventure",
+   "carried": "wonders what gadget is next",
+   "tilted": "giggles at the tilt",
+   "shaken": "half thrilled, half dizzy",
+   "set_down": "ready to tinker",
+   "face_down": "curious what is under there"
+  },
+  "animation": {
+   "style": "hop",
+   "energy": 0.85
+  },
+  "cooldown_seconds": 45
+ },
+ "voice": {
+  "neural": "en-US-AnaNeural",
+  "neural_rate": "-8%",
+  "neural_source": "provisional pick",
+  "pitch": 1.2,
+  "rate": 1.08
+ }
+}

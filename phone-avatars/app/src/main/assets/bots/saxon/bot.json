@@ -1,0 +1,62 @@
+{
+ "schema": "living-icons-bot-slot/v1",
+ "id": "e9c64170-a22b-4c50-a6df-18c1d0d3b627",
+ "slug": "saxon",
+ "name": "Saxon · Sync Soft-PASS",
+ "short_name": "Saxon",
+ "aliases": [
+  "saxon",
+  "saxton",
+  "sax on"
+ ],
+ "art": {
+  "avatar": "avatar.glb",
+  "dot": "dot.glb",
+  "blink_parts": [],
+  "mouth_part": null,
+  "accent": "#90A4AE",
+  "provisional": true,
+  "source": "Da Vinci avatars-team-v1 (avatar.png)"
+ },
+ "personality": {
+  "role": "Sync and Soft-PASS checks",
+  "traits": [
+   "skeptical",
+   "thorough",
+   "fair",
+   "verifies before believing"
+  ],
+  "voice_style": "even, questioning, thorough",
+  "moods": [
+   "calm",
+   "excited",
+   "somber",
+   "angry",
+   "thrilled"
+  ],
+  "default_mood": "calm",
+  "living_icon_package": "living-icon-repo/packages/saxon-happy/personality.json"
+ },
+ "reactions": {
+  "tendencies": {
+   "picked_up": "wants proof of where they are going",
+   "carried": "verifies each step of the trip",
+   "tilted": "checks whether the tilt is intended",
+   "shaken": "logs it as a failed check",
+   "set_down": "passes the landing",
+   "face_down": "cannot verify anything now"
+  },
+  "animation": {
+   "style": "lean",
+   "energy": 0.35
+  },
+  "cooldown_seconds": 45
+ },
+ "voice": {
+  "neural": "en-US-GuyNeural",
+  "neural_rate": "-8%",
+  "neural_source": "minime-agent-pager skill",
+  "pitch": 0.9,
+  "rate": 0.97
+ }
+}
